@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ravintola Tarantupa</title>
+
+    <!-- SEO + Social -->
+    <meta name="description" content="Ravintola Tarantupa – Viihtyisä lounasravintola Tuusulan Hyrylässä. Lounas arkisin klo 10–14.30. Kotiruokaa vuodesta 1997." />
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:title" content="Ravintola Tarantupa" />
+    <meta property="og:description" content="Viihtyisä lounasravintola Tuusulan Hyrylässä. Maukasta kotiruokaa jo vuodesta 1997. Lounas arkisin klo 10–14.30." />
+    <meta property="og:locale" content="fi_FI" />
+    <meta property="og:site_name" content="Ravintola Tarantupa" />
+
+    <!-- Structured data (Google rich results) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Ravintola Tarantupa",
+      "description": "Viihtyisä lounasravintola Tuusulan Hyrylässä. Maukasta kotiruokaa jo vuodesta 1997.",
+      "servesCuisine": "Finnish",
+      "priceRange": "€",
+      "foundingDate": "1997",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Isonkivenkuja 4",
+        "addressLocality": "Tuusula",
+        "postalCode": "04300",
+        "addressCountry": "FI"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 60.4017,
+        "longitude": 25.0334
+      },
+      "telephone": "+358-9-273-3357",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "opens": "07:00",
+          "closes": "15:00"
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <a class="skipLink" href="#main">Siirry sisältöön</a>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

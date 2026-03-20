@@ -1,0 +1,25 @@
+{
+  "name": "restuarant",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "translate": "node scripts/translate-fi-to-en.mjs",
+    "predev": "npm run translate",
+    "dev": "vite",
+    "prebuild": "npm run translate",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.4",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "i18next": "^25.8.13",
+    "lucide-react": "^0.575.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-i18next": "^16.5.4"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "home": "Home",
+    "lunch": "Lunch",
+    "contact": "Contact",
+    "ariaLabel": "Main navigation",
+    "skipToContent": "Skip to content",
+    "languageLabel": "Language"
+  },
+  "hero": {
+    "tagline": "A cosy lunch restaurant in Tuusula Hyrylä. Home-cooked food since\u00a01997.",
+    "supporting": "We serve lunch every weekday from\u00a010\u00a0am\u00a0–\u00a02:30\u00a0pm. Warmly welcome!",
+    "ctaLunch": "View lunch menu",
+    "ctaDirections": "Get directions",
+    "trustYears": "28+ years",
+    "trustLabel": "of service"
+  },
+  "quickInfo": {
+    "title": "Key information",
+    "openLabel": "Hours",
+    "lunchLabel": "Lunch",
+    "locationLabel": "Location",
+    "locationValue": "Tuusula Hyrylä / Sula area",
+    "phoneLabel": "Call",
+    "statusOpen": "Open now",
+    "statusClosed": "Closed",
+    "copyPhoneAria": "Copy phone number",
+    "opensToday": "Opens today at {{time}}",
+    "opensTomorrow": "Opens tomorrow at {{time}}",
+    "opensMonday": "Opens Monday at {{time}}"
+  },
+  "lunch": {
+    "title": "Weekly lunch",
+    "intro2": "Warmly welcome!",
+    "included": "Lunch includes a generous salad bar, daily pizzas, rice, potatoes (mashed and fried), vegetables, bread, dessert, juice, home brew, water, and coffee or tea.",
+    "menuTitle": "This week's menu",
+    "menuAriaLabel": "Weekly lunch menu",
+    "dayChipsAria": "Jump to a day's menu",
+    "legendL": "lactose-free",
+    "legendG": "gluten-free",
+    "priceTitle": "Price list",
+    "priceAfterNote": "Note! After 1\u00a0pm, lunch buffet",
+    "lunchEndsIn": "Lunch ends in",
+    "lunchStartsIn": "Lunch starts in",
+    "weekendNote": "Next week's menu will be posted on Monday"
+  },
+  "days": {
+    "mon": "Monday",
+    "tue": "Tuesday",
+    "wed": "Wednesday",
+    "thu": "Thursday",
+    "fri": "Friday"
+  },
+  "dishes": {
+    "mon": [
+      "Meatballs in cream sauce",
+      "Mashed potatoes",
+      "Chicken soup (L)",
+      "Vegetarian: Lentil curry with rice (L, G)"
+    ],
+    "tue": [
+      "Fried fish with dill potatoes",
+      "Remoulade sauce (L)",
+      "Frankfurter soup (L)",
+      "Vegetarian: Mushroom pasta"
+    ],
+    "wed": [
+      "Beef stroganoff",
+      "Steamed rice (L, G)",
+      "Pea soup with mustard (L, G)",
+      "Vegetarian: Tofu stir-fry with vegetables (L, G)"
+    ],
+    "thu": [
+      "Karelian stew with boiled potatoes (L, G)",
+      "Beetroot salad (L, G)",
+      "Salmon soup (L, G)",
+      "Vegetarian: Vegetable patty with herb sauce (L)"
+    ],
+    "fri": [
+      "Chicken curry with rice (L, G)",
+      "Raita (L, G)",
+      "Tomato soup with basil (L, G)",
+      "Vegetarian: Vegetable paella (L, G)"
+    ]
+  },
+  "prices": {
+    "lounas": "Lunch",
+    "keittolounas": "Soup lunch",
+    "elakelainen": "Senior",
+    "takeaway": "Take-away lunch",
+    "kortit": "10-meal lunch tickets",
+    "popular": "Most popular",
+    "bestValue": "Best value"
+  },
+  "contact": {
+    "title": "Contact",
+    "addressLabel": "Address",
+    "areaLabel": "Area",
+    "areaValue": "Sula industrial area, Tuusula Hyrylä",
+    "phoneLabel": "Phone",
+    "hoursLabel": "Opening hours",
+    "lunchTimeLabel": "Lunch time",
+    "mapTitle": "Ravintola Tarantupa location"
+  },
+  "today": "Today",
+  "badge": {
+    "L": "Lactose-free",
+    "G": "Gluten-free"
+  },
+  "menu": {
+    "copy": "Copy",
+    "copied": "Copied!",
+    "copyAria": "Copy weekly menu",
+    "print": "Print",
+    "printAria": "Print weekly menu",
+    "share": "Share",
+    "shareAria": "Share weekly menu",
+    "priceCopyAria": "Copy price list"
+  },
+  "schedule": {
+    "weekdaysShort": "Mon–Fri",
+    "hoursRange": "{{start}} – {{end}}",
+    "weekdayHoursRange": "{{days}} {{start}} – {{end}}"
+  },
+  "footer": {
+    "tagline": "Home-cooked food in Tuusula Hyrylä since 1997.",
+    "seeYou": "See you at lunch!"
+  },
+  "cta": {
+    "call": "Call"
+  }
+}

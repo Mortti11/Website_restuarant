@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "home": "Etusivu",
+    "lunch": "Lounas",
+    "contact": "Yhteystiedot",
+    "ariaLabel": "Päävalikko",
+    "skipToContent": "Siirry sisältöön",
+    "languageLabel": "Kieli"
+  },
+  "hero": {
+    "tagline": "Viihtyisä lounasravintola Tuusulan Hyrylässä. Maukasta kotiruokaa jo vuodesta\u00a01997.",
+    "supporting": "Tarjoilemme lounasta joka arkipäivä klo\u00a010–14.30. Lämpimästi tervetuloa!",
+    "ctaLunch": "Tutustu lounaslistaan",
+    "ctaDirections": "Katso reittiohjeet",
+    "trustYears": "28+ vuotta",
+    "trustLabel": "palvelua"
+  },
+  "quickInfo": {
+    "title": "Tärkeimmät tiedot",
+    "openLabel": "Aukiolo",
+    "lunchLabel": "Lounas",
+    "locationLabel": "Sijainti",
+    "locationValue": "Tuusulan Hyrylä / Sulan alue",
+    "phoneLabel": "Soita",
+    "statusOpen": "Avoinna nyt",
+    "statusClosed": "Suljettu",
+    "copyPhoneAria": "Kopioi puhelinnumero",
+    "opensToday": "Avaamme tänään klo {{time}}",
+    "opensTomorrow": "Avaamme huomenna klo {{time}}",
+    "opensMonday": "Avaamme maanantaina klo {{time}}"
+  },
+  "lunch": {
+    "title": "Viikon lounas",
+    "intro2": "Lämpimästi tervetuloa!",
+    "included": "Lounaaseen sisältyy runsas salaattipöytä, päivän pizzat, riisi, peruna (muusi ja paistettu), kasviksia, leipä, jälkiruoka, mehu, kotikalja, vesi sekä kahvi tai tee.",
+    "menuTitle": "Viikon lounaslista",
+    "menuAriaLabel": "Viikon lounaslista",
+    "dayChipsAria": "Siirry päivän ruokalistaan",
+    "legendL": "laktoositon",
+    "legendG": "gluteeniton",
+    "priceTitle": "Hinnasto",
+    "priceAfterNote": "Huom! Klo 13.00 jälkeen lounasbuffet",
+    "lunchEndsIn": "Lounas vielä",
+    "lunchStartsIn": "Lounas alkaa",
+    "weekendNote": "Ensi viikon ruokalista julkaistaan maanantaina"
+  },
+  "days": {
+    "mon": "Maanantai",
+    "tue": "Tiistai",
+    "wed": "Keskiviikko",
+    "thu": "Torstai",
+    "fri": "Perjantai"
+  },
+  "dishes": {
+    "mon": [
+      "Lihapullat kermaviillikastikkeessa",
+      "Perunamuusi",
+      "Broilerikeitto (L)",
+      "Kasvisvaihtoehto: Linssikastike ja riisi (L, G)"
+    ],
+    "tue": [
+      "Paistettu kala ja dilliperunat",
+      "Remouladekastike (L)",
+      "Nakkikeitto (L)",
+      "Kasvisvaihtoehto: Herkkusienipasta"
+    ],
+    "wed": [
+      "Naudanliha-stroganoff",
+      "Höyrytetty riisi (L, G)",
+      "Hernekeitto ja sinappi (L, G)",
+      "Kasvisvaihtoehto: Tofu-wok ja kasvikset (L, G)"
+    ],
+    "thu": [
+      "Karjalanpaisti ja keitetyt perunat (L, G)",
+      "Punajuurisalaatti (L, G)",
+      "Lohikeitto (L, G)",
+      "Kasvisvaihtoehto: Kasvispihvi ja yrttikastike (L)"
+    ],
+    "fri": [
+      "Broileri-currykastike ja riisi (L, G)",
+      "Raita (L, G)",
+      "Tomaattikeitto ja basilika (L, G)",
+      "Kasvisvaihtoehto: Kasvispaella (L, G)"
+    ]
+  },
+  "prices": {
+    "lounas": "Lounas",
+    "keittolounas": "Keittolounas",
+    "elakelainen": "Eläkeläiset",
+    "takeaway": "Take-away lounas",
+    "kortit": "10 kpl lounaslippuja",
+    "popular": "Suosituin",
+    "bestValue": "Paras arvo"
+  },
+  "contact": {
+    "title": "Yhteystiedot",
+    "addressLabel": "Osoite",
+    "areaLabel": "Alue",
+    "areaValue": "Sulan teollisuusalueella, Tuusulan Hyrylässä",
+    "phoneLabel": "Puhelin",
+    "hoursLabel": "Aukioloajat",
+    "lunchTimeLabel": "Lounasaika",
+    "mapTitle": "Ravintola Tarantupa sijainti"
+  },
+  "today": "Tänään",
+  "badge": {
+    "L": "Laktoositon",
+    "G": "Gluteeniton"
+  },
+  "menu": {
+    "copy": "Kopioi",
+    "copied": "Kopioitu!",
+    "copyAria": "Kopioi viikon ruokalista",
+    "print": "Tulosta",
+    "printAria": "Tulosta viikon ruokalista",
+    "share": "Jaa",
+    "shareAria": "Jaa viikon ruokalista",
+    "priceCopyAria": "Kopioi hinnasto"
+  },
+  "schedule": {
+    "weekdaysShort": "Ma–Pe",
+    "hoursRange": "klo {{start}}–{{end}}",
+    "weekdayHoursRange": "{{days}} klo {{start}}–{{end}}"
+  },
+  "footer": {
+    "tagline": "Kotiruokaa Tuusulan Hyrylässä jo vuodesta 1997.",
+    "seeYou": "Nähdään lounaalla!"
+  },
+  "cta": {
+    "call": "Soita"
+  }
+}
